@@ -3,9 +3,10 @@
 use App\Http\Controllers\Controller;
 use App\Http\Controllers\Dashboard;
 use App\Http\Controllers\LocationController;
+use App\Http\Controllers\VehicleTypeController;
 use App\Http\Controllers\TransactionController;
 
-use App\Http\Controllers\UserController;
+//use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 
@@ -17,7 +18,7 @@ Route::resource('/location', App\Http\Controllers\LocationController::class);
 Route::resource('/vehicle_type', App\Http\Controllers\VehicleTypeController::class);
 // also register hyphenated route names expected by views
 Route::resource('/vehicle-type', App\Http\Controllers\VehicleTypeController::class);
-Route::resource('users', UserController::class);
+// Route::resource('users', UserController::class);
 Route::get('/transaction', [TransactionController::class, 'index'])->name('transaction.index');
 
 Route::post('/transaction/enter', [TransactionController::class, 'store'])->name('transaction.enter');

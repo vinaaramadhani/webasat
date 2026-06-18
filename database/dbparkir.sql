@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Waktu pembuatan: 14 Jun 2026 pada 10.00
+-- Waktu pembuatan: 18 Jun 2026 pada 03.05
 -- Versi server: 10.4.32-MariaDB
 -- Versi PHP: 8.2.12
 
@@ -43,8 +43,7 @@ CREATE TABLE `locations` (
 
 INSERT INTO `locations` (`id`, `location_name`, `max_motorcycle`, `max_car`, `max_other`, `created_at`, `updated_at`) VALUES
 (1, 'Gedung A', 3, 0, 0, '2026-06-09 01:01:50', '2026-06-09 01:01:50'),
-(5, 'Gedung B', 3, 2, 1, '2026-06-09 13:29:58', '2026-06-09 13:29:58'),
-(6, 'Gedung C', 3, 2, 1, '2026-06-09 13:52:42', '2026-06-09 13:52:42');
+(5, 'Gedung B', 3, 2, 1, '2026-06-09 13:29:58', '2026-06-09 13:29:58');
 
 -- --------------------------------------------------------
 
@@ -100,7 +99,9 @@ CREATE TABLE `sessions` (
 --
 
 INSERT INTO `sessions` (`id`, `user_id`, `ip_address`, `user_agent`, `payload`, `last_activity`) VALUES
-('fJGjCMURu0M1AT4MW3kdGto35vihXfLcCQNgfe1o', NULL, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0', 'YTozOntzOjY6Il90b2tlbiI7czo0MDoiZU4wSzFaeW1jR3U5N25aWG9zZEFYUm16NDNwdjVlZ2Zud3Y5WHB0ZSI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzM6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMC90cmFuc2FjdGlvbiI7czo1OiJyb3V0ZSI7czoxNzoidHJhbnNhY3Rpb24uaW5kZXgiO31zOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX19', 1781014571);
+('fJGjCMURu0M1AT4MW3kdGto35vihXfLcCQNgfe1o', NULL, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0', 'YTozOntzOjY6Il90b2tlbiI7czo0MDoiZU4wSzFaeW1jR3U5N25aWG9zZEFYUm16NDNwdjVlZ2Zud3Y5WHB0ZSI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzM6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMC90cmFuc2FjdGlvbiI7czo1OiJyb3V0ZSI7czoxNzoidHJhbnNhY3Rpb24uaW5kZXgiO31zOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX19', 1781014571),
+('J0sz4AE3l2ZxgV6aYOeGDhqH1LObnlpE28ocDUjR', NULL, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0', 'YTozOntzOjY6Il90b2tlbiI7czo0MDoiQVZWTDFWbHoybW5GOXJZajdmcHBBUTV6RW5BRW9MaWdiR0M3ZUkyZCI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzM6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMC90cmFuc2FjdGlvbiI7czo1OiJyb3V0ZSI7czoxNzoidHJhbnNhY3Rpb24uaW5kZXgiO31zOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX19', 1781744665),
+('tYcgyQrHogKQ0KtQ4VZ2DNR0qRWsxl1TjwSQl0DU', NULL, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.124.2 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36', 'YTozOntzOjY6Il90b2tlbiI7czo0MDoiNWQ5cUZGcjg1bXB3TnJZblRlY3dvRWZrYzltR01GcWYyZWdEWlc5MiI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MjE6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMCI7czo1OiJyb3V0ZSI7Tjt9czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319fQ==', 1781744510);
 
 -- --------------------------------------------------------
 
@@ -132,11 +133,7 @@ CREATE TABLE `transactions` (
 INSERT INTO `transactions` (`id`, `id_lokasi`, `no_tiket`, `no_polisi`, `id_jenis`, `masuk`, `keluar`, `perjam_pertama`, `perjam_berikutnya`, `max_perhari`, `total_jam`, `total_bayar`, `created_at`, `updated_at`) VALUES
 (2, 1, 'T2026060910065841', 'FG78476763', 3, '2026-06-09 10:06:58', '2026-06-09 10:13:33', 2000, 1000, 10000, 7, 7598, '2026-06-09 03:06:58', '2026-06-09 03:13:33'),
 (3, 1, 'T2026060910154973', 'y57837', 3, '2026-06-09 10:15:49', '2026-06-09 10:16:21', 2000, 1000, 10000, 1, 2000, '2026-06-09 03:15:49', '2026-06-09 03:16:21'),
-(4, 1, 'T2026060910160873', 'y86867', 3, '2026-06-09 10:16:08', '2026-06-09 10:24:04', 2000, 1000, 10000, 8, 8940, '2026-06-09 03:16:08', '2026-06-09 03:24:04'),
-(6, 1, 'T2026060917262780', 'T65473', 3, '2026-06-09 17:26:27', '2026-06-09 17:27:10', 2000, 1000, 10000, 1, 2000, '2026-06-09 10:26:27', '2026-06-09 10:27:10'),
-(7, 1, 'T2026060920321174', 'F7954232', 3, '2026-06-09 20:32:11', '2026-06-09 20:36:44', 2000, 1000, 10000, 5, 5559, '2026-06-09 13:32:11', '2026-06-09 13:36:44'),
-(9, 5, 'T2026060920544299', 'F8905', 5, '2026-06-09 20:54:42', '2026-06-09 20:55:43', 2000, 1000, 10000, 1, 2029, '2026-06-09 13:54:42', '2026-06-09 13:55:43'),
-(10, 6, 'T2026060920562162', 'T6478', 1, '2026-06-09 20:56:21', '2026-06-09 20:57:03', 3000, 1000, 15000, 1, 3000, '2026-06-09 13:56:21', '2026-06-09 13:57:03');
+(4, 1, 'T2026060910160873', 'y86867', 3, '2026-06-09 10:16:08', '2026-06-09 10:24:04', 2000, 1000, 10000, 8, 8940, '2026-06-09 03:16:08', '2026-06-09 03:24:04');
 
 -- --------------------------------------------------------
 
